@@ -1,0 +1,10 @@
+node_modules
+.pnp.cjs
+.pnp.loader.mjs
+.next
+out
+storybook-static
+.env*
+.supabase
+.DS_Store
+**/*.local

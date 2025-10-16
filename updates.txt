@@ -1,0 +1,6 @@
+*** Updates for Layer Styling Controls ***
+- Both Appearance and Effects panels now subscribe directly to Fabric canvas selection events, so as soon as you click a layer on the canvas or in the sidebar the controls populate with live values.
+- Fill, stroke, stroke-width, opacity, rotation, and shadow sliders are wired to the active Fabric object; edits propagate immediately via `store.updateActiveObject`, and the panels refresh to reflect the new styling.
+- Added hex and gradient options to the palette, ensuring the selected layer or canvas background updates as soon as a color is applied.
+
+With these changes, the layer editing toolbox is fully functional and you can restyle text, blocks, and circles in real time.
